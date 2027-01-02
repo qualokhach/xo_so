@@ -1,8 +1,8 @@
 {
   "schema_version": 3,
-  "updated_at_vietnam": "2027-01-02T18:30:20+07:00",
+  "updated_at_vietnam": "2027-01-02T18:45:21+07:00",
   "status": "ok",
-  "record_count": 710,
+  "record_count": 713,
   "files": [
     {
       "url": "data/archive/2026-09.json",
@@ -73,7 +73,7 @@
     },
     {
       "url": "data/archive/2027-01.json",
-      "count": 14,
+      "count": 17,
       "kinds": [
         "vietlott",
         "xsmb",
@@ -81,7 +81,9 @@
         "xsmt"
       ],
       "products": [
-        "MEGA 6/45"
+        "MAX 3D PRO",
+        "MEGA 6/45",
+        "POWER 6/55"
       ],
       "from": "2027-01-01",
       "to": "2027-01-02"
@@ -105,18 +107,18 @@
     "lotto_5_35_days": 30
   },
   "collection_report": {
-    "updated_at_vietnam": "2027-01-02T18:30:20+07:00",
+    "updated_at_vietnam": "2027-01-02T18:45:21+07:00",
     "sources": {
       "xsmb": {
         "attempts": [
           {
             "source": "KQXS.vn miền Bắc",
             "url": "https://m.kqxs.vn/mien-bac",
-            "status": "valid_existing_only",
-            "draw_count": 1,
-            "valid_count": 1,
-            "new_count": 0,
-            "seconds": 2.57
+            "status": "new_valid_draws",
+            "draw_count": 2,
+            "valid_count": 2,
+            "new_count": 1,
+            "seconds": 1.92
           },
           {
             "source": "KetQua.org miền Bắc",
@@ -125,7 +127,7 @@
             "draw_count": 0,
             "valid_count": 0,
             "new_count": 0,
-            "seconds": 1.25
+            "seconds": 0.92
           },
           {
             "source": "XSKT.io miền Bắc",
@@ -134,14 +136,14 @@
             "draw_count": 0,
             "valid_count": 0,
             "new_count": 0,
-            "seconds": 1.42
+            "seconds": 1.09
           },
           {
             "source": "Dò Vé Số VN (trang tổng hợp)",
             "url": "https://dovesovn.com/",
             "status": "error",
             "error": "HTTPError: HTTP Error 404: Not Found",
-            "seconds": 0.66
+            "seconds": 0.54
           },
           {
             "source": "KQXS.info.vn (trang tổng hợp)",
@@ -150,12 +152,12 @@
             "draw_count": 0,
             "valid_count": 0,
             "new_count": 0,
-            "seconds": 1.6
+            "seconds": 1.4
           }
         ],
         "selected_source": "kqxs_mb",
-        "valid_records_seen": 1,
-        "new_records_locked": 0,
+        "valid_records_seen": 2,
+        "new_records_locked": 1,
         "source_warning": null
       },
       "xsmt": {
@@ -167,7 +169,7 @@
             "draw_count": 5,
             "valid_count": 5,
             "new_count": 0,
-            "seconds": 2.25
+            "seconds": 1.79
           },
           {
             "source": "KetQua.org miền Trung",
@@ -176,7 +178,7 @@
             "draw_count": 2,
             "valid_count": 2,
             "new_count": 0,
-            "seconds": 0.42
+            "seconds": 0.88
           },
           {
             "source": "XSKT.io miền Trung",
@@ -185,14 +187,14 @@
             "draw_count": 0,
             "valid_count": 0,
             "new_count": 0,
-            "seconds": 1.31
+            "seconds": 0.95
           },
           {
             "source": "Dò Vé Số VN (trang tổng hợp)",
             "url": "https://dovesovn.com/",
             "status": "error",
             "error": "HTTPError: HTTP Error 404: Not Found",
-            "seconds": 0.64
+            "seconds": 0.54
           },
           {
             "source": "KQXS.info.vn (trang tổng hợp)",
@@ -201,7 +203,7 @@
             "draw_count": 0,
             "valid_count": 0,
             "new_count": 0,
-            "seconds": 1.48
+            "seconds": 1.13
           }
         ],
         "selected_source": "kqxs_mt",
@@ -218,7 +220,7 @@
             "draw_count": 7,
             "valid_count": 7,
             "new_count": 0,
-            "seconds": 2.0
+            "seconds": 1.8
           },
           {
             "source": "KetQua.org miền Nam",
@@ -227,7 +229,7 @@
             "draw_count": 3,
             "valid_count": 3,
             "new_count": 0,
-            "seconds": 1.17
+            "seconds": 0.34
           },
           {
             "source": "XSKT.io miền Nam",
@@ -236,14 +238,14 @@
             "draw_count": 0,
             "valid_count": 0,
             "new_count": 0,
-            "seconds": 1.34
+            "seconds": 0.47
           },
           {
             "source": "Dò Vé Số VN (trang tổng hợp)",
             "url": "https://dovesovn.com/",
             "status": "error",
             "error": "HTTPError: HTTP Error 404: Not Found",
-            "seconds": 0.64
+            "seconds": 0.53
           },
           {
             "source": "KQXS.info.vn (trang tổng hợp)",
@@ -252,7 +254,7 @@
             "draw_count": 0,
             "valid_count": 0,
             "new_count": 0,
-            "seconds": 1.11
+            "seconds": 0.86
           }
         ],
         "selected_source": "kqxs_mn",
@@ -267,7 +269,7 @@
             "source": "https://vietlott.vn/vi/trung-thuong/ket-qua-trung-thuong/645",
             "status": "error",
             "error": "HTTPError: HTTP Error 403: Forbidden",
-            "seconds": 0.26
+            "seconds": 0.21
           },
           {
             "source": "https://www.minhngoc.net.vn/ket-qua-xo-so/dien-toan-vietlott/mega-6x45.html",
@@ -275,7 +277,7 @@
             "draw_count": 10,
             "valid_count": 10,
             "new_count": 0,
-            "seconds": 2.76
+            "seconds": 2.0
           },
           {
             "source": "https://lottpicker.vn/?route=vietlott/mega645.results",
@@ -283,7 +285,7 @@
             "draw_count": 0,
             "valid_count": 0,
             "new_count": 0,
-            "seconds": 2.29
+            "seconds": 1.47
           },
           {
             "source": "https://xosohn.com/vietlott/mega-645",
@@ -291,7 +293,7 @@
             "draw_count": 0,
             "valid_count": 0,
             "new_count": 0,
-            "seconds": 0.85
+            "seconds": 1.21
           },
           {
             "source": "https://cvwork.vn/ket-qua-xo-so/vietlott/mega-645",
@@ -299,7 +301,7 @@
             "draw_count": 0,
             "valid_count": 0,
             "new_count": 0,
-            "seconds": 2.16
+            "seconds": 1.59
           },
           {
             "source": "https://xosovietguide.com/lich-su/",
@@ -307,7 +309,7 @@
             "draw_count": 0,
             "valid_count": 0,
             "new_count": 0,
-            "seconds": 0.48
+            "seconds": 0.8
           },
           {
             "source": "https://xosovietloto.com/lich-su/",
@@ -315,7 +317,7 @@
             "draw_count": 0,
             "valid_count": 0,
             "new_count": 0,
-            "seconds": 2.72
+            "seconds": 2.18
           },
           {
             "source": "https://andromeda.com.vn/vietlott-max3d/",
@@ -323,7 +325,7 @@
             "draw_count": 0,
             "valid_count": 0,
             "new_count": 0,
-            "seconds": 2.18
+            "seconds": 1.59
           },
           {
             "source": "https://www.hpsc.com.vn/xo-so-vietlott.html",
@@ -331,13 +333,13 @@
             "draw_count": 0,
             "valid_count": 0,
             "new_count": 0,
-            "seconds": 1.26
+            "seconds": 1.14
           },
           {
             "source": "https://xosonay.com/vietlott/",
             "status": "error",
             "error": "TimeoutError: The read operation timed out",
-            "seconds": 8.06
+            "seconds": 8.08
           }
         ],
         "selected_source": "mega645",
@@ -352,15 +354,15 @@
             "source": "https://vietlott.vn/vi/trung-thuong/ket-qua-trung-thuong/655",
             "status": "error",
             "error": "HTTPError: HTTP Error 403: Forbidden",
-            "seconds": 0.02
+            "seconds": 0.03
           },
           {
             "source": "https://www.minhngoc.net.vn/ket-qua-xo-so/dien-toan-vietlott/power-6x55.html",
-            "status": "valid_existing_only",
+            "status": "new_valid_draws",
             "draw_count": 10,
             "valid_count": 10,
-            "new_count": 0,
-            "seconds": 2.64
+            "new_count": 1,
+            "seconds": 1.79
           },
           {
             "source": "https://lottpicker.vn/?route=vietlott/power655.results",
@@ -368,7 +370,7 @@
             "draw_count": 0,
             "valid_count": 0,
             "new_count": 0,
-            "seconds": 3.25
+            "seconds": 2.3
           },
           {
             "source": "https://xosovietguide.com/lich-su/",
@@ -376,7 +378,7 @@
             "draw_count": 0,
             "valid_count": 0,
             "new_count": 0,
-            "seconds": 0.42
+            "seconds": 0.57
           },
           {
             "source": "https://xosovietloto.com/lich-su/",
@@ -384,7 +386,7 @@
             "draw_count": 0,
             "valid_count": 0,
             "new_count": 0,
-            "seconds": 3.14
+            "seconds": 2.95
           },
           {
             "source": "https://cvwork.vn/ket-qua-xo-so/vietlott/power-655",
@@ -392,7 +394,7 @@
             "draw_count": 0,
             "valid_count": 0,
             "new_count": 0,
-            "seconds": 1.98
+            "seconds": 1.54
           },
           {
             "source": "https://xosohn.com/vietlott/power-655",
@@ -400,7 +402,7 @@
             "draw_count": 0,
             "valid_count": 0,
             "new_count": 0,
-            "seconds": 0.8
+            "seconds": 2.79
           },
           {
             "source": "https://andromeda.com.vn/",
@@ -408,7 +410,7 @@
             "draw_count": 0,
             "valid_count": 0,
             "new_count": 0,
-            "seconds": 2.27
+            "seconds": 1.89
           },
           {
             "source": "https://www.hpsc.com.vn/xo-so-vietlott.html",
@@ -416,7 +418,7 @@
             "draw_count": 0,
             "valid_count": 0,
             "new_count": 0,
-            "seconds": 0.07
+            "seconds": 0.11
           },
           {
             "source": "https://xosonay.com/vietlott/",
@@ -427,7 +429,7 @@
         ],
         "selected_source": "power655",
         "valid_records_seen": 10,
-        "new_records_locked": 0,
+        "new_records_locked": 1,
         "source_warning": null
       },
       "lotto535": {
@@ -437,7 +439,7 @@
             "source": "https://vietlott.vn/vi/trung-thuong/ket-qua-trung-thuong/535",
             "status": "error",
             "error": "HTTPError: HTTP Error 403: Forbidden",
-            "seconds": 0.02
+            "seconds": 0.03
           },
           {
             "source": "https://xosomoinhat.com/xo-so-lotto-535",
@@ -445,7 +447,7 @@
             "draw_count": 20,
             "valid_count": 20,
             "new_count": 0,
-            "seconds": 2.06
+            "seconds": 1.63
           },
           {
             "source": "https://xosovietguide.com/lich-su/",
@@ -453,7 +455,7 @@
             "draw_count": 0,
             "valid_count": 0,
             "new_count": 0,
-            "seconds": 0.45
+            "seconds": 0.53
           },
           {
             "source": "https://cvwork.vn/ket-qua-xo-so/vietlott/power-5-35",
@@ -461,13 +463,13 @@
             "draw_count": 0,
             "valid_count": 0,
             "new_count": 0,
-            "seconds": 2.94
+            "seconds": 2.08
           },
           {
             "source": "https://xosohn.com/vietlott/lotto-535",
             "status": "error",
             "error": "HTTPError: HTTP Error 404: Not Found",
-            "seconds": 0.2
+            "seconds": 0.32
           },
           {
             "source": "https://lottpicker.vn/",
@@ -475,7 +477,7 @@
             "draw_count": 0,
             "valid_count": 0,
             "new_count": 0,
-            "seconds": 1.83
+            "seconds": 1.26
           },
           {
             "source": "https://andromeda.com.vn/",
@@ -483,7 +485,7 @@
             "draw_count": 0,
             "valid_count": 0,
             "new_count": 0,
-            "seconds": 2.39
+            "seconds": 1.87
           },
           {
             "source": "https://www.hpsc.com.vn/xo-so-vietlott.html",
@@ -491,7 +493,7 @@
             "draw_count": 0,
             "valid_count": 0,
             "new_count": 0,
-            "seconds": 0.07
+            "seconds": 0.09
           },
           {
             "source": "https://www.vietnamyello.com/lottery/results/history",
@@ -499,13 +501,13 @@
             "draw_count": 0,
             "valid_count": 0,
             "new_count": 0,
-            "seconds": 0.59
+            "seconds": 0.69
           },
           {
             "source": "https://xosonay.com/vietlott/",
             "status": "error",
             "error": "TimeoutError: The read operation timed out",
-            "seconds": 8.02
+            "seconds": 8.03
           }
         ],
         "selected_source": "lotto535",
@@ -520,7 +522,7 @@
             "source": "https://vietlott.vn/vi/trung-thuong/ket-qua-trung-thuong/max-3D.html",
             "status": "error",
             "error": "HTTPError: HTTP Error 403: Forbidden",
-            "seconds": 0.02
+            "seconds": 0.03
           },
           {
             "source": "https://andromeda.com.vn/vietlott-max3d/",
@@ -528,7 +530,7 @@
             "draw_count": 0,
             "valid_count": 0,
             "new_count": 0,
-            "seconds": 2.04
+            "seconds": 1.2
           },
           {
             "source": "https://lottpicker.vn/?route=vietlott/max3d.results",
@@ -536,7 +538,7 @@
             "draw_count": 0,
             "valid_count": 0,
             "new_count": 0,
-            "seconds": 2.78
+            "seconds": 2.37
           },
           {
             "source": "https://xosovietguide.com/lich-su/",
@@ -544,7 +546,7 @@
             "draw_count": 0,
             "valid_count": 0,
             "new_count": 0,
-            "seconds": 0.54
+            "seconds": 0.57
           },
           {
             "source": "https://xosovietloto.com/lich-su/",
@@ -552,7 +554,7 @@
             "draw_count": 0,
             "valid_count": 0,
             "new_count": 0,
-            "seconds": 2.4
+            "seconds": 1.91
           },
           {
             "source": "https://www.xsmbav.com/xo-so-vietlott",
@@ -560,7 +562,7 @@
             "draw_count": 0,
             "valid_count": 0,
             "new_count": 0,
-            "seconds": 1.1
+            "seconds": 1.04
           },
           {
             "source": "https://www.hpsc.com.vn/xo-so-vietlott.html",
@@ -576,13 +578,13 @@
             "draw_count": 0,
             "valid_count": 0,
             "new_count": 0,
-            "seconds": 0.52
+            "seconds": 0.65
           },
           {
             "source": "https://xosonay.com/vietlott/",
             "status": "error",
             "error": "TimeoutError: The read operation timed out",
-            "seconds": 8.01
+            "seconds": 8.02
           },
           {
             "source": "https://www.lotteryfool.com/results/vietlott",
@@ -590,7 +592,7 @@
             "draw_count": 0,
             "valid_count": 0,
             "new_count": 0,
-            "seconds": 0.49
+            "seconds": 1.36
           }
         ],
         "selected_source": null,
@@ -613,7 +615,7 @@
             "draw_count": 0,
             "valid_count": 0,
             "new_count": 0,
-            "seconds": 2.66
+            "seconds": 1.92
           },
           {
             "source": "https://andromeda.com.vn/vietlott-max3d/",
@@ -621,7 +623,7 @@
             "draw_count": 0,
             "valid_count": 0,
             "new_count": 0,
-            "seconds": 2.3
+            "seconds": 1.56
           },
           {
             "source": "https://xosovietguide.com/lich-su/",
@@ -629,13 +631,13 @@
             "draw_count": 0,
             "valid_count": 0,
             "new_count": 0,
-            "seconds": 0.52
+            "seconds": 0.62
           },
           {
             "source": "https://xosohn.com/vietlott/max-3d-plus",
             "status": "error",
             "error": "HTTPError: HTTP Error 404: Not Found",
-            "seconds": 0.65
+            "seconds": 0.7
           },
           {
             "source": "https://cvwork.vn/ket-qua-xo-so/vietlott/max-3d-plus",
@@ -643,7 +645,7 @@
             "draw_count": 0,
             "valid_count": 0,
             "new_count": 0,
-            "seconds": 2.92
+            "seconds": 2.24
           },
           {
             "source": "https://www.xsmbav.com/xo-so-vietlott",
@@ -651,7 +653,7 @@
             "draw_count": 0,
             "valid_count": 0,
             "new_count": 0,
-            "seconds": 0.78
+            "seconds": 0.73
           },
           {
             "source": "https://www.hpsc.com.vn/xo-so-vietlott.html",
@@ -659,7 +661,7 @@
             "draw_count": 0,
             "valid_count": 0,
             "new_count": 0,
-            "seconds": 0.78
+            "seconds": 0.63
           },
           {
             "source": "https://www.vietnamyello.com/lottery/results/history",
@@ -667,7 +669,7 @@
             "draw_count": 0,
             "valid_count": 0,
             "new_count": 0,
-            "seconds": 0.47
+            "seconds": 0.64
           },
           {
             "source": "https://xosonay.com/vietlott/",
@@ -688,7 +690,7 @@
             "source": "https://vietlott.vn/vi/trung-thuong/ket-qua-trung-thuong/max-3DPro.html",
             "status": "error",
             "error": "HTTPError: HTTP Error 403: Forbidden",
-            "seconds": 0.02
+            "seconds": 0.03
           },
           {
             "source": "https://xskt.com.vn/xsmax3dpro",
@@ -696,7 +698,7 @@
             "draw_count": 0,
             "valid_count": 0,
             "new_count": 0,
-            "seconds": 1.57
+            "seconds": 1.27
           },
           {
             "source": "https://xosophonix.vn/vietlott/max-3d-pro",
@@ -704,21 +706,21 @@
             "draw_count": 10,
             "valid_count": 10,
             "new_count": 0,
-            "seconds": 1.36
+            "seconds": 2.3
           },
           {
             "source": "https://doveso.com.vn/vietlott-max-3d-pro/",
-            "status": "valid_existing_only",
+            "status": "new_valid_draws",
             "draw_count": 10,
             "valid_count": 10,
-            "new_count": 0,
-            "seconds": 1.45
+            "new_count": 1,
+            "seconds": 1.28
           },
           {
             "source": "https://cupdienlamdong.com/xo-so-max-3d-pro/",
             "status": "error",
             "error": "HTTPError: HTTP Error 526: <none>",
-            "seconds": 0.11
+            "seconds": 0.17
           },
           {
             "source": "https://cvwork.vn/ket-qua-xo-so/vietlott/max-3d-pro",
@@ -726,7 +728,7 @@
             "draw_count": 0,
             "valid_count": 0,
             "new_count": 0,
-            "seconds": 2.04
+            "seconds": 1.53
           },
           {
             "source": "https://vineco.net.vn/kqxs-max-3d-pro.html",
@@ -734,7 +736,7 @@
             "draw_count": 10,
             "valid_count": 10,
             "new_count": 0,
-            "seconds": 1.13
+            "seconds": 0.84
           },
           {
             "source": "https://vesophuocdanh.vn/vietlott/max-3d-pro",
@@ -742,7 +744,7 @@
             "draw_count": 0,
             "valid_count": 0,
             "new_count": 0,
-            "seconds": 2.18
+            "seconds": 1.46
           },
           {
             "source": "https://hpsc.com.vn/xs-max-3d-pro.html",
@@ -750,7 +752,7 @@
             "draw_count": 0,
             "valid_count": 0,
             "new_count": 0,
-            "seconds": 0.85
+            "seconds": 0.65
           },
           {
             "source": "https://www.vietnamyello.com/lottery/results/history",
@@ -758,16 +760,20 @@
             "draw_count": 0,
             "valid_count": 0,
             "new_count": 0,
-            "seconds": 0.46
+            "seconds": 0.64
           }
         ],
         "selected_source": "max3dpro",
-        "valid_records_seen": 18,
-        "new_records_locked": 0,
+        "valid_records_seen": 19,
+        "new_records_locked": 1,
         "source_warning": null
       }
     },
-    "added": [],
+    "added": [
+      "xsmb|2027-01-02|Miền Bắc",
+      "vietlott|POWER 6/55|2027-01-02|1445",
+      "vietlott|MAX 3D PRO|2027-01-02|826"
+    ],
     "kept_existing": 710,
     "quarantined_count": 6,
     "retention": {
